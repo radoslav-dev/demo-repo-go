@@ -33,7 +33,7 @@ jobs:
           subject-path: '${{ github.workspace }}/demo-repo-go-binary'
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: demo-repo-go-binary
           path: demo-repo-go-binary
