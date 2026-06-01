@@ -25,7 +25,7 @@ jobs:
 #          cosign-release: 'v2.1.1'
 
       - name: Setup Docker buildx
-        uses: docker/setup-buildx-action@79abd3f86f79a9d68a23c75a09a9a85889262adf
+        uses: docker/setup-buildx-action@22b48a429f10e1de233237b5c534c9c3d2e41597
 
       - name: Log into registry ${{ env.REGISTRY }}
         uses: docker/login-action@28218f9b04b4f3f62068d7b6ce6ca5b26e35336c
